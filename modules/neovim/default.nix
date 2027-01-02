@@ -18,6 +18,9 @@
     extraPackages = with pkgs; [
       # nvim-treesitter builds parsers with it (and Xcode CLT's cc)
       tree-sitter
+      # blink.cmp builds its fuzzy matcher with them (and Xcode CLT's cc)
+      cargo
+      rustc
     ];
   };
 
